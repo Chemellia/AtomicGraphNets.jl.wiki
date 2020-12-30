@@ -1,7 +1,7 @@
 This page introduces the bare minimum graph theory concepts to understand the math behind graph convolution. It is NOT intended as an exhaustive resource, but rather as a practical jumpstart.
 
 ## What is a graph?
-A graph is an object described by a set of nodes **nodes** and a set of **edges** that connect them:
+A graph is an object described by a set of **nodes** and a set of **edges** that connect them:
 
 <img src="https://github.com/aced-differentiate/AtomicGraphNets.jl/blob/master/img/graph.png" width="450">
 
