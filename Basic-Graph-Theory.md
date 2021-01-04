@@ -48,7 +48,7 @@ So what's so special about this matrix? It seems like a pretty arbitrary definit
 
 ![](https://github.com/aced-differentiate/AtomicGraphNets.jl/blob/master/img/conv.gif)
 
-If you want a deeper dive into the magic of the graph Laplacian, [this](https://samidavies.wordpress.com/2016/09/20/whats-up-with-the-graph-laplacian/) is a fun read! But the important thing to know is that this, in the most general sense, is how we do graph convolution! In real applications, the ``graph signal'' is a feature matrix rather than a vector, as we'll generally have a vector of features for each node, and these get stacked to form the matrix. You can convince yourself with some basic linear algebra that the result of this is the same as if you applied the convolutional operation (i.e., multiplying by the Laplacian) to a bunch of vectors individually and stacked the results.
+If you want a deeper dive into the magic of the graph Laplacian, [this](https://samidavies.wordpress.com/2016/09/20/whats-up-with-the-graph-laplacian/) is a fun read! But the important thing to know is that this, in the most general sense, is how we do graph convolution! In real applications, the "graph signal" is a feature matrix rather than a vector, as we'll generally have a vector of features for each node, and these get stacked to form the matrix. You can convince yourself with some basic linear algebra that the result of this is the same as if you applied the convolutional operation (i.e., multiplying by the Laplacian) to a bunch of vectors individually and stacked the results.
 
 ## Remarks
 A few other miscellaneous comments that might be useful to understand...
